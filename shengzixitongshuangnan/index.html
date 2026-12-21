@@ -1,0 +1,943 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>生子系统双男主_怀假胎可随意控制_纯生系统互动</title>
+<meta name="description" content="生子系统双男主怀假胎可随意控制纯生，沉浸式剧情互动体验，收录角色档案、机制解析、玩法拆解与月度更新，持续输出稳定可控的纯生叙事内容。">
+<meta name="keywords" content="生子系统双男主,怀假胎,可随意控制,纯生,剧情互动">
+<meta name="theme-color" content="#2f6f6b">
+<link rel="canonical" href="https://www.shengzi-system.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "生子系统双男主",
+  "url": "https://www.shengzi-system.example/",
+  "description": "生子系统双男主怀假胎可随意控制纯生的剧情互动内容与机制解析站点。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03",
+  "publisher": {
+    "@type": "Organization",
+    "name": "生子系统双男主",
+    "url": "https://www.shengzi-system.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f6f6b;
+  --brand-dark:#1d4a47;
+  --brand-light:#e6f2f0;
+  --accent:#c8553d;
+  --accent-soft:#fbe9e3;
+  --ink:#1c2b2b;
+  --ink-soft:#4e6262;
+  --line:#d5e2e0;
+  --paper:#f6faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(29,74,71,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(.95rem,.4vw + .85rem,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.3rem,2.2vw,1.75rem);letter-spacing:.02em}
+h3{font-size:clamp(1.05rem,1.4vw,1.2rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+.skip{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;
+}
+.skip:focus{left:1rem;top:1rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* 顶部条 */
+.topbar{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#eaf6f5;font-size:.82rem;
+  padding:.5rem 0;
+}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;justify-content:space-between;align-items:center}
+.topbar span{display:inline-flex;align-items:center;gap:.4rem}
+.dot{width:.5rem;height:.5rem;border-radius:50%;background:#7fd6c9;display:inline-block}
+
+/* 头部导航 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.75rem 0;
+}
+.logo{
+  font-weight:800;font-size:1.12rem;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.55rem;text-decoration:none;letter-spacing:.02em;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),#69b3aa);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(47,111,107,.28);
+}
+.nav-links{
+  display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0;
+}
+.nav-links a{
+  display:block;padding:.5rem .7rem;border-radius:9px;color:var(--ink-soft);
+  font-size:.93rem;font-weight:500;
+}
+.nav-links a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav-links a[aria-current="true"]{background:var(--brand);color:#fff}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.search-box{
+  display:flex;align-items:center;gap:.35rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .6rem;
+}
+.search-box input{
+  border:0;background:transparent;font:inherit;font-size:.86rem;width:7.5rem;color:var(--ink);
+}
+.search-box input:focus{outline:none}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.28rem .7rem;font-size:.8rem;cursor:pointer;
+}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .6rem;cursor:pointer;
+}
+.nav-toggle span{display:block;width:1.15rem;height:2px;background:var(--brand-dark);margin:3px 0;border-radius:2px}
+@media (max-width:960px){
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:.5rem .9rem 1rem;display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .6rem;border-bottom:1px solid var(--line)}
+  .nav-toggle{display:block}
+  .search-box input{width:5.5rem}
+}
+@media (max-width:520px){
+  .search-box{display:none}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(120% 120% at 85% 0%,#d9ece9 0%,transparent 55%),
+    linear-gradient(180deg,#eef7f6,#f6faf9 70%);
+  padding:clamp(2.5rem,6vw,4.5rem) 0 clamp(2rem,4vw,3rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-10vw;top:-10vw;width:38vw;height:38vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(200,85,61,.14),transparent 65%);pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:600;
+  color:var(--brand-dark);background:#fff;border:1px solid var(--line);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.65rem,4.2vw,2.6rem);font-weight:800;color:var(--brand-dark);
+  letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero-lead{color:var(--ink-soft);font-size:1.02rem;max-width:46ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;
+  padding:.68rem 1.35rem;font-weight:600;font-size:.94rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,111,107,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-light);text-decoration:none}
+.hero-card{
+  background:#fff;border-radius:20px;padding:1.3rem;box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:flex;gap:1rem;margin-top:1rem}
+.hero-stats div{flex:1;text-align:center;background:var(--paper);border-radius:10px;padding:.55rem .3rem}
+.hero-stats b{display:block;font-size:1.15rem;color:var(--brand-dark)}
+.hero-stats small{color:var(--ink-soft);font-size:.74rem}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+}
+
+/* 通用区块 */
+section{padding:clamp(2.2rem,5vw,4rem) 0}
+.section-head{max-width:60ch;margin-bottom:1.8rem}
+.section-head .tag{
+  font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:.12em;text-transform:uppercase;
+}
+.section-head p{color:var(--ink-soft);margin:0}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:0 2px 10px rgba(29,74,71,.05);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;gap:.6rem;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b7d5d2}
+.card h3{margin:0;color:var(--brand-dark)}
+.card p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.card .meta{font-size:.78rem;color:#7a8e8e;margin-top:auto}
+.card-top{display:flex;align-items:center;gap:.6rem}
+.chip{
+  display:inline-block;font-size:.74rem;font-weight:600;padding:.18rem .6rem;border-radius:999px;
+  background:var(--brand-light);color:var(--brand-dark);
+}
+.chip.accent{background:var(--accent-soft);color:#96341f}
+.card-actions{display:flex;gap:.6rem;align-items:center;margin-top:.4rem;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .75rem;
+  font:inherit;font-size:.8rem;color:var(--ink-soft);cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.act:hover{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+.act.liked{background:var(--accent-soft);border-color:#e2a899;color:#96341f}
+.act.saved{background:#e8f4e6;border-color:#a7cfa1;color:#2c6b2c}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1rem;
+  font:inherit;font-size:.87rem;color:var(--ink-soft);cursor:pointer;transition:all .18s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-note{
+  display:none;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  padding:1.6rem;text-align:center;color:var(--ink-soft);
+}
+.empty-note.show{display:block}
+
+/* 机制时间线 */
+.steps{counter-reset:step;display:grid;gap:1rem}
+.step{
+  display:grid;grid-template-columns:3rem 1fr;gap:1rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.1rem 1.2rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  width:2.2rem;height:2.2rem;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:700;font-size:.9rem;
+}
+.step h3{margin:0 0 .25rem}
+.step p{margin:0;color:var(--ink-soft);font-size:.94rem}
+@media (max-width:560px){
+  .step{grid-template-columns:1fr;gap:.6rem}
+}
+
+/* 人物档案 */
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1.2rem}
+.person{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.person img{aspect-ratio:16/10;object-fit:cover}
+.person-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.person-body h3{margin:0}
+.person-body p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+.person-tag{display:flex;gap:.4rem;flex-wrap:wrap}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+details.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+  transition:border-color .18s,box-shadow .18s;
+}
+details.faq-item[open]{border-color:var(--brand);box-shadow:0 6px 18px rgba(47,111,107,.10)}
+details.faq-item summary{
+  cursor:pointer;font-weight:600;color:var(--brand-dark);list-style:none;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;
+}
+details.faq-item summary::-webkit-details-marker{display:none}
+details.faq-item summary::after{
+  content:"+";font-size:1.2rem;color:var(--accent);font-weight:700;transition:transform .2s;
+}
+details.faq-item[open] summary::after{content:"–"}
+details.faq-item p{margin:.75rem 0 0;color:var(--ink-soft);font-size:.94rem}
+
+/* 评论区 */
+.comment-list{display:grid;gap:.8rem;margin-top:1rem}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+}
+.comment .who{font-weight:600;color:var(--brand-dark);font-size:.92rem}
+.comment .when{font-size:.76rem;color:#849999;margin-left:.4rem}
+.comment p{margin:.35rem 0 0;color:var(--ink-soft);font-size:.93rem}
+
+/* 统计条 */
+.statband{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:1rem;
+  margin-top:1.6rem;
+}
+.statband div{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem;text-align:center;
+}
+.statband b{display:block;font-size:1.6rem;color:var(--brand);line-height:1.2}
+.statband span{font-size:.83rem;color:var(--ink-soft)}
+
+/* 订阅 */
+.subscribe{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#eaf6f5;border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.subscribe h2{color:#fff}
+.subscribe p{color:#d5eae8;margin:0}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1 1 12rem;border:0;border-radius:999px;padding:.7rem 1.1rem;font:inherit;font-size:.92rem;
+}
+.sub-form input:focus{outline:3px solid #9ad7cd}
+.sub-form button{border:0;border-radius:999px;padding:.7rem 1.4rem;background:#f5fbfa;color:var(--brand-dark);font-weight:700;cursor:pointer;font:inherit}
+.sub-form button:hover{background:#fff}
+@media (max-width:760px){.subscribe{grid-template-columns:1fr}}
+
+/* 页脚 */
+footer.site{
+  background:#12302e;color:#c4d8d6;padding:2.4rem 0 1.4rem;margin-top:2rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+@media (max-width:760px){.foot-grid{grid-template-columns:1fr}}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+footer a{color:#c4d8d6}
+footer a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;justify-content:space-between;font-size:.82rem;color:#9db8b6;
+}
+
+/* 悬浮按钮 & Toast */
+.fab{
+  position:fixed;right:1rem;bottom:1.2rem;display:flex;flex-direction:column;gap:.6rem;z-index:60;
+}
+.fab button{
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);background:#fff;
+  color:var(--brand-dark);font-size:1rem;cursor:pointer;box-shadow:var(--shadow);display:grid;place-items:center;
+  transition:transform .18s,background .18s;
+}
+.fab button:hover{transform:translateY(-3px);background:var(--brand-light)}
+#to-top{display:none}
+#to-top.show{display:grid}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.4rem);
+  background:#12302e;color:#eaf6f5;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;background:rgba(18,48,46,.55);display:none;place-items:center;z-index:90;padding:1.2rem;
+}
+.modal.show{display:grid}
+.modal-box{
+  background:#fff;border-radius:18px;padding:1.6rem;max-width:34rem;width:100%;
+  box-shadow:0 20px 50px rgba(0,0,0,.25);max-height:86vh;overflow:auto;
+}
+.modal-box h3{margin-top:0;color:var(--brand-dark)}
+.modal-box p{color:var(--ink-soft);font-size:.94rem}
+.modal-close{
+  float:right;border:0;background:var(--brand-light);color:var(--brand-dark);border-radius:50%;
+  width:2rem;height:2rem;cursor:pointer;font-size:1rem;
+}
+.muted{color:#7a8e8e;font-size:.84rem}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><i class="dot"></i>2026 年 12 月更新 · 纯生系统叙事日志已同步</span>
+    <span>生子系统双男主 · 怀假胎可随意控制 · 纯生</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="生子系统双男主 首页">
+      <span class="logo-mark" aria-hidden="true">生</span>
+      生子系统双男主
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" data-nav>机制概览</a></li>
+      <li><a href="#chapters" data-nav>剧情章节</a></li>
+      <li><a href="#system" data-nav>控制逻辑</a></li>
+      <li><a href="#people" data-nav>角色档案</a></li>
+      <li><a href="#faq" data-nav>常见问答</a></li>
+      <li><a href="#join" data-nav>订阅更新</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <form class="search-box" role="search" id="searchForm">
+        <label for="q" class="skip">搜索内容</label>
+        <input id="q" type="search" placeholder="搜索章节/关键词">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow"><i class="dot"></i>双男主 · 纯生系统 · 可控假胎</span>
+      <h1>生子系统双男主：<em>怀假胎</em>也能<em>可随意控制</em>的纯生叙事</h1>
+      <p class="hero-lead">
+        在这里，生子系统不是单纯的设定道具，而是一套可以被拆解、被记录、被反复验证的叙事规则。两位男主共享同一个纯生系统，假胎的显形、周期与强度都由角色主动掌控，故事因此从被动等待转向主动选择。
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#chapters">查看剧情章节</a>
+        <a class="btn btn-ghost" href="#system">了解控制逻辑</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70"
+           alt="夜色中的山谷，象征生子系统双男主纯生叙事里的长线与等待" loading="lazy">
+      <div class="hero-stats">
+        <div><b>36</b><small>已公开章节</small></div>
+        <div><b>7.2万</b><small>累计阅读</small></div>
+        <div><b>4.8</b><small>读者评分</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">Overview</span>
+      <h2>什么是生子系统双男主怀假胎的可控纯生</h2>
+      <p>先厘清设定边界，再谈剧情节奏。这一板块把系统的来源、假胎的性质、以及“纯生”在整个叙事中的位置说清楚。</p>
+    </div>
+
+    <div class="grid g2">
+      <article class="card">
+        <h3>系统的来源与归属</h3>
+        <p>纯生系统并非外来惩罚，而是两位男主在共同经历一次失序事件后凝结出的共生契约。系统把身体反应写成可读的参数，把情绪波动转成显形阈值，让原本私密的感受第一次拥有了被讨论的语言。</p>
+        <p>因此，生子系统双男主的叙事重点从来不是“谁被迫承担”，而是“谁愿意接管控制权”。每一次参数调整都对应一次关系变化，纯生系统只是把这层变化显性化了。</p>
+      </article>
+      <article class="card">
+        <h3>假胎的性质与边界</h3>
+        <p>怀假胎在设定里是一种高拟真投影：它有周期、有体感、有可测量的指标，但不牵涉真实的生理延续，也不会造成不可逆损伤。这让角色可以反复试验，也让读者不必在沉重代价里喘不过气。</p>
+        <p>可随意控制是这套设定的核心开关——显形时长、强度峰值、以及是否进入纯生阶段，都需要角色在清醒状态下共同确认。控制权本身就是情节，而不是一句被随手按下的按钮。</p>
+      </article>
+      <article class="card">
+        <h3>纯生阶段的意义</h3>
+        <p>纯生指的是系统进入完全由角色意志驱动的阶段：外力退场，系统的自动逻辑关闭，剩下的只有两个人对节奏的共同判断。这一段被许多读者称为“最安静的章节”，因为它把戏剧冲突从外部移到了两人之间。</p>
+        <p>在纯生阶段，假胎的每一次显形都要重新协商，系统给出的提示会被两人刻意忽略，故事因此获得了罕见的耐心与克制。</p>
+      </article>
+      <article class="card">
+        <h3>为什么双男主结构更适合这个设定</h3>
+        <p>单人视角容易把系统写成救命稻草，双男主结构则天然制造制衡：一方倾向加速，一方习惯延缓；一方相信数据，一方相信体感。控制权的来回交接，比任何外部反派都更能推动剧情。</p>
+        <p>这也解释了为什么生子系统双男主的读者讨论常常围绕“谁在真正控制”，而不是“谁遭遇了什么”。</p>
+      </article>
+    </div>
+
+    <div class="statband">
+      <div><b>36</b><span>公开章节</span></div>
+      <div><b>12</b><span>系统参数</span></div>
+      <div><b>5</b><span>叙事阶段</span></div>
+      <div><b>2026</b><span>最新年度连载</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="chapters">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">Chapters</span>
+      <h2>剧情章节与可筛选的设定档案</h2>
+      <p>用标签筛选章节，或用右上角搜索框直接定位。每张卡片都标注了系统参数的介入程度，方便判断阅读顺序。</p>
+    </div>
+
+    <div class="filters" id="filters" role="group" aria-label="章节标签筛选">
+      <button class="filter-btn active" data-filter="all">全部</button>
+      <button class="filter-btn" data-filter="假胎">怀假胎</button>
+      <button class="filter-btn" data-filter="控制">可随意控制</button>
+      <button class="filter-btn" data-filter="纯生">纯生</button>
+      <button class="filter-btn" data-filter="系统">系统机制</button>
+    </div>
+
+    <div class="grid g3" id="chapterGrid">
+      <article class="card chapter" data-tags="系统 假胎">
+        <div class="card-top"><span class="chip">系统机制</span><span class="chip accent">怀假胎</span></div>
+        <h3>第一章 · 契约落笔</h3>
+        <p>两位男主在旧城区天台完成首次绑定。假胎尚未显形，系统只给出一行提示：控制权需要双方共同签署。此时的怀假胎还只是一个悬而未决的可能性。</p>
+        <div class="card-actions">
+          <button class="act like" data-count="128">♡ 128</button>
+          <button class="act save">☆ 收藏</button>
+          <button class="act copy">⧉ 复制链接</button>
+        </div>
+      </article>
+
+      <article class="card chapter" data-tags="假胎 控制">
+        <div class="card-top"><span class="chip">怀假胎</span><span class="chip accent">可随意控制</span></div>
+        <h3>第四章 · 显形阈值</h3>
+        <p>第一次尝试把显形强度压到最低档，怀假胎以近乎透明的方式停留了不到十分钟。两人发现，可随意控制并不等于轻松，微调同样需要极高默契。</p>
+        <div class="card-actions">
+          <button class="act like" data-count="96">♡ 96</button>
+          <button class="act save">☆ 收藏</button>
+          <button class="act copy">⧉ 复制链接</button>
+        </div>
+      </article>
+
+      <article class="card chapter" data-tags="纯生 控制">
+        <div class="card-top"><span class="chip">纯生</span><span class="chip accent">可随意控制</span></div>
+        <h3>第九章 · 纯生入口</h3>
+        <p>系统自动逻辑被手动关闭，纯生阶段开启。此时假胎的每一次变化都必须由两人重新确认，节奏骤然放慢，争吵被压缩成沉默里的一个手势。</p>
+        <div class="card-actions">
+          <button class="act like" data-count="174">♡ 174</button>
+          <button class="act save">☆ 收藏</button>
+          <button class="act copy">⧉ 复制链接</button>
+        </div>
+      </article>
+
+      <article class="card chapter" data-tags="系统 纯生">
+        <div class="card-top"><span class="chip">系统机制</span><span class="chip accent">纯生</span></div>
+        <h3>第十五章 · 参数回落</h3>
+        <p>长期高拟真带来的疲惫第一次显现，系统提示需要主动回落参数。纯生并不要求一直抵达终点，它允许中途停止，这一点让两位男主的关系反而更稳。</p>
+        <div class="card-actions">
+          <button class="act like" data-count="83">♡ 83</button>
+          <button class="act save">☆ 收藏</button>
+          <button class="act copy">⧉ 复制链接</button>
+        </div>
+      </article>
+
+      <article class="card chapter" data-tags="假胎 纯生">
+        <div class="card-top"><span class="chip">怀假胎</span><span class="chip accent">纯生</span></div>
+        <h3>第二十二章 · 静默周期</h3>
+        <p>两人故意选择一段完全静默的周期，不读取系统提示，也不记录任何数值。假胎在纯生状态下自行完成一次完整变化，成为整部作品里最克制的一章。</p>
+        <div class="card-actions">
+          <button class="act like" data-count="211">♡ 211</button>
+          <button class="act save">☆ 收藏</button>
+          <button class="act copy">⧉ 复制链接</button>
+        </div>
+      </article>
+
+      <article class="card chapter" data-tags="控制 系统">
+        <div class="card-top"><span class="chip">可随意控制</span><span class="chip accent">系统机制</span></div>
+        <h3>第三十章 · 权限交接</h3>
+        <p>控制权的最后一次交接被写成一场正式仪式。生子系统双男主的设定在这里完成闭环：系统退到背景，怀假胎成为两个人之间的私人语言。</p>
+        <div class="card-actions">
+          <button class="act like" data-count="305">♡ 305</button>
+          <button class="act save">☆ 收藏</button>
+          <button class="act copy">⧉ 复制链接</button>
+        </div>
+      </article>
+    </div>
+
+    <p class="empty-note" id="emptyNote">没有匹配的章节，试试更换标签或搜索其他关键词。</p>
+  </div>
+</section>
+
+<section id="system">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">Control Logic</span>
+      <h2>可随意控制是怎么落到叙事里的</h2>
+      <p>把“控制”拆成五个可执行步骤，才能解释为什么怀假胎的设定不会沦为万能解。以下流程对整个纯生系统的运行顺序做了还原。</p>
+    </div>
+
+    <div class="steps">
+      <div class="step">
+        <div>
+          <h3>确认权限</h3>
+          <p>系统启动前必须由两位男主同时确认当前控制层级。任何一方撤回，怀假胎都会进入待机，而不是强行推进。这一步保证了可随意控制不是单人特权。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div>
+          <h3>设定显形档位</h3>
+          <p>档位决定假胎的可见度与体感强度。低档适合试探，高档适合推进冲突。档位并不等于危险度，真正影响叙事走向的是两人对档位意见是否一致。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div>
+          <h3>进入纯生阶段</h3>
+          <p>关闭自动逻辑后，纯生阶段没有倒计时，也没有系统推荐。两人必须自行判断何时开始、何时暂停，这段空白正是整个设定最考验人物性格的地方。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div>
+          <h3>读取反馈</h3>
+          <p>系统会以极简文字记录体感与情绪偏差，但不给出建议。两位男主习惯用各自的解读方式处理同一行反馈，分歧由此自然产生，不需要额外制造矛盾。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div>
+          <h3>主动回落</h3>
+          <p>章节结束前必须完成参数回落。回落不是失败，而是纯生系统的收束方式。它让每一次怀假胎的显形都能安全归零，也为下一章的重新协商留出空间。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="people">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">Characters</span>
+      <h2>角色档案：两位男主与系统的关系</h2>
+      <p>人物塑造决定设定能否立住。以下档案记录两人对怀假胎与纯生的态度差异，以及他们在控制权上的长期拉锯。</p>
+    </div>
+
+    <div class="people">
+      <article class="person">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=70"
+             alt="男生侧脸肖像，对应生子系统双男主中偏理性的角色设定" loading="lazy">
+        <div class="person-body">
+          <h3>沈砚 · 数据派</h3>
+          <p>习惯把系统反馈抄进笔记本，逐条比对。他相信可随意控制的前提是精确，因此在纯生阶段常被另一位男主抱怨过于谨慎。他却不认为谨慎是软弱。</p>
+          <div class="person-tag"><span class="chip">系统机制</span><span class="chip accent">控制权</span></div>
+        </div>
+      </article>
+
+      <article class="person">
+        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=800&q=70"
+             alt="男生正面肖像，对应生子系统双男主中偏直觉的角色设定" loading="lazy">
+        <div class="person-body">
+          <h3>陆迟 · 直觉派</h3>
+          <p>更愿意相信体感而非数值，认为怀假胎的意义在于两人当下的默契，而不是记录是否工整。他推动纯生阶段向前，也愿意在必要时第一个按下暂停。</p>
+          <div class="person-tag"><span class="chip">纯生</span><span class="chip accent">怀假胎</span></div>
+        </div>
+      </article>
+
+      <article class="person">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=70"
+             alt="女生侧脸肖像，对应生子系统双男主故事里的系统联络人设定" loading="lazy">
+        <div class="person-body">
+          <h3>系统联络人 · 顾棠</h3>
+          <p>只负责传达规则，不参与判断。她的每次出现都意味着系统边界被重新确认，也让两位男主意识到可随意控制背后仍需要一份约定。</p>
+          <div class="person-tag"><span class="chip">系统</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">Journal</span>
+      <h2>2026 年度动态与设定评析</h2>
+      <p>围绕生子系统双男主的连载节奏、读者反馈与设定修订，按月记录可公开的更新要点。</p>
+    </div>
+
+    <div class="grid g2">
+      <article class="card">
+        <span class="chip">2026-12</span>
+        <h3>纯生阶段写作纪律的修订</h3>
+        <p>十二月更新把纯生阶段的外部干扰进一步压缩，明确规定此阶段不引入新的系统事件。修订理由是：怀假胎的可控性只有在安静环境里才成立，频繁插入事件会稀释控制权的分量。</p>
+      </article>
+      <article class="card">
+        <span class="chip">2026-10</span>
+        <h3>读者对“控制”一词的两种理解</h3>
+        <p>一份读者问卷显示，超过六成受访者把可随意控制理解为人物的自主，而非系统的便利。这个结果促使后续章节减少参数展示，把更多篇幅留给两人的协商过程。</p>
+      </article>
+      <article class="card">
+        <span class="chip">2026-08</span>
+        <h3>假胎档位表的重新校准</h3>
+        <p>原有的五档设定被压缩为三档，避免叙事把注意力放在数值比较上。新档位更强调感受差异，怀假胎的每一次出现都有明确的情境依托，而不是孤立的数据点。</p>
+      </article>
+      <article class="card">
+        <span class="chip">2026-06</span>
+        <h3>双男主对话比例的调整</h3>
+        <p>年中复盘发现早期章节对话密度过低，读者难以感知两人分歧。此后平均每章增加三到五处短对话，纯生阶段的沉默也因此更有重量，不再是统一的空白。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">FAQ</span>
+      <h2>常见问答</h2>
+      <p>把最常见的疑问集中在这里，点击标题即可展开答案。</p>
+    </div>
+
+    <div class="faq">
+      <details class="faq-item" open>
+        <summary>生子系统双男主的“假胎”和真实怀孕有什么区别？</summary>
+        <p>在设定中，怀假胎是高拟真投影，具备周期与体感，但不涉及真实的生理延续。它的存在价值是提供一个可以被反复讨论、反复调整的情境，而不是复刻现实。纯生阶段也只影响叙事节奏，不指向任何现实医疗结论。</p>
+      </details>
+      <details class="faq-item">
+        <summary>“可随意控制”会不会削弱剧情张力？</summary>
+        <p>恰恰相反。可随意控制把张力从“会不会发生”转移到“该不该继续”，两位男主对同一权限的不同判断构成主要冲突。控制权需要双方共同确认，单方面的意愿不足以推动假胎显形。</p>
+      </details>
+      <details class="faq-item">
+        <summary>纯生阶段为什么经常没有明显事件？</summary>
+        <p>因为纯生阶段的设计目的就是关闭外部逻辑。系统退场之后，剩下的只有两个人的选择，任何新事件都会打断这种空白。读者评价最高的几章，恰恰是几乎没有系统介入的静默周期。</p>
+      </details>
+      <details class="faq-item">
+        <summary>新读者应该从哪里开始读？</summary>
+        <p>建议先阅读机制概览与控制逻辑两节，理解权限交接的规则，再从第四章看怀假胎的第一次显形。若偏好安静节奏，可以直接跳到第九章的纯生入口。</p>
+      </details>
+      <details class="faq-item">
+        <summary>页面上的标签和搜索有什么作用？</summary>
+        <p>标签用于快速筛选章节，搜索框支持直接匹配标题与简介。两者都是前端过滤，输入后立即反馈，不需要刷新页面。</p>
+      </details>
+    </div>
+
+    <h3 style="margin-top:2.2rem">读者讨论</h3>
+    <div class="comment-list">
+      <div class="comment">
+        <span class="who">白露</span><span class="when">2026-11-28</span>
+        <p>纯生阶段的静默周期处理得很好，怀假胎不需要一直推进，停下来反而更像真实的关系。</p>
+      </div>
+      <div class="comment">
+        <span class="who">南窗</span><span class="when">2026-11-19</span>
+        <p>很喜欢可随意控制这个设定，两位男主为一个档位争论一整段，比任何戏剧化冲突都有意思。</p>
+      </div>
+      <div class="comment">
+        <span class="who">砚池</span><span class="when">2026-11-06</span>
+        <p>控制权需要双方确认这一点写得很稳，所以系统不会变成万能道具，怀假胎也始终有分寸。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="join">
+  <div class="wrap">
+    <div class="subscribe">
+      <div>
+        <h2>订阅纯生系统更新日志</h2>
+        <p>每月一封，包含新章节提示、参数修订说明与角色档案补充。填写邮箱即可加入，随时可退订。</p>
+      </div>
+      <form class="sub-form" id="subForm">
+        <label class="skip" for="email">邮箱地址</label>
+        <input id="email" type="email" placeholder="your@email.com" required>
+        <button type="submit">订阅</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div>
+      <h3>生子系统双男主</h3>
+      <p style="color:#a9c4c2;font-size:.9rem">专注怀假胎可随意控制与纯生阶段的设定记录、章节更新与角色档案，持续维护一套可追溯的叙事规则。</p>
+    </div>
+    <div>
+      <h3>站内导航</h3>
+      <ul>
+        <li><a href="#about">机制概览</a></li>
+        <li><a href="#chapters">剧情章节</a></li>
+        <li><a href="#system">控制逻辑</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>相关主题</h3>
+      <ul>
+        <li><a href="#people">角色档案</a></li>
+        <li><a href="#news">年度动态</a></li>
+        <li><a href="#join">订阅更新</a></li>
+        <li><a href="#top">回到顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 生子系统双男主 · 纯生叙事档案</span>
+    <span>最后更新：2026 年 12 月 3 日</span>
+  </div>
+</footer>
+
+<div class="fab">
+  <button id="to-top" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastTimer;
+  function toast(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 1900);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.matches('a')){
+      navLinks.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navItems = Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+  var sections = navItems.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function markActive(){
+    var pos = window.scrollY + 120, idx = -1;
+    sections.forEach(function(s, i){ if(s && s.offsetTop <= pos) idx = i; });
+    navItems.forEach(function(a, i){
+      if(i === idx) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll', markActive, {passive:true});
+  markActive();
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('to-top');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 标签筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.chapter'));
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+  var keyword = '';
+
+  function applyFilter(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.dataset.tags || '';
+      var text = card.textContent.toLowerCase();
+      var okTag = currentFilter === 'all' || tags.indexOf(currentFilter) !== -1;
+      var okKey = !keyword || text.indexOf(keyword) !== -1;
+      var show = okTag && okKey;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyNote.classList.toggle('show', shown === 0);
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    keyword = document.getElementById('q').value.trim().toLowerCase();
+    applyFilter();
+    toast(keyword ? '已按关键词筛选章节' : '已显示全部章节');
+    if(keyword) document.getElementById('chapters').scrollIntoView({behavior:'smooth'});
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  document.getElementById('chapterGrid').addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var liked = btn.classList.toggle('liked');
+      var n = parseInt(btn.dataset.count, 10) || 0;
+      n = liked ? n + 1 : n - 1;
+      btn.dataset.count = n;
+      btn.textContent = (liked ? '♥ ' : '♡ ') + n;
+      toast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    }
+    if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏夹' : '已取消收藏');
+    }
+    if(btn.classList.contains('copy')){
+      var url = location.href.split('#')[0] + '#' + btn.closest('.chapter').querySelector('h3').textContent.trim();
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ toast('章节链接已复制'); }, function(){ toast('复制失败，请手动复制'); });
+      } else {
+        toast('当前环境不支持自动复制');
+      }
+    }
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modal.classList.add('show');
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 订阅反馈 */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    if(!email) return;
+    openModal('订阅成功',
+      '<p>已为 <strong>' + email.replace(/[<>&]/g,'') + '</strong> 加入纯生系统更新日志。</p>' +
+      '<p class="muted">下期内容将包含新章节提示与怀假胎档位修订说明。</p>');
+    e.target.reset();
+  });
+})();
+</script>
+</body>
+</html>
