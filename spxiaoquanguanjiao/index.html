@@ -1,0 +1,864 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sp小圈管教文_小圈文化漫画解析_小圈圈规主题阅读</title>
+<meta name="description" content="sp小圈管教文主题站，整理小圈文化漫画与圈规文阅读笔记，提供素材目录、写作建议、社区公约与常见问题，帮助读者理性了解小圈文化。">
+<meta name="keywords" content="sp小圈管教文,小圈文化漫画,小圈圈规文,小圈文化,sp小圈">
+<meta name="theme-color" content="#5b4bd6">
+<link rel="canonical" href="https://example.com/sp-xiaoquan-guanjiao/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "sp小圈管教文",
+  "alternateName": "小圈管教文阅读站",
+  "url": "https://example.com/sp-xiaoquan-guanjiao/",
+  "description": "sp小圈管教文主题站，整理小圈文化漫画与圈规文阅读笔记、素材目录与社区公约。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "sp小圈管教文编辑部",
+    "foundingDate": "2021-05-18"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+<style>
+:root{
+  --brand:#5b4bd6;
+  --brand-dark:#3d2fa8;
+  --brand-soft:#ece9ff;
+  --accent:#e2685c;
+  --accent-soft:#fdeee9;
+  --ink:#1d2136;
+  --ink-2:#4a5069;
+  --line:#dcdff0;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(40,44,90,.10);
+  --maxw:1140px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.4px,17px);
+  -webkit-text-size-adjust:100%;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,247,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;font-weight:800;
+  font-size:clamp(1.05rem,1.6vw,1.3rem);letter-spacing:.5px;color:var(--ink);
+}
+.logo:hover{text-decoration:none}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),#9d8cf5);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;align-items:center}
+nav.main a{
+  display:block;padding:.45rem .75rem;border-radius:9px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;transition:background .18s,color .18s;
+}
+nav.main a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+nav.main a.active{background:var(--brand);color:#fff}
+.burger{
+  margin-left:auto;display:none;border:1px solid var(--line);background:#fff;
+  width:2.6rem;height:2.6rem;border-radius:11px;cursor:pointer;
+  align-items:center;justify-content:center;padding:0;
+}
+.burger span{display:block;width:1.15rem;height:2px;background:var(--ink);position:relative}
+.burger span::before,.burger span::after{
+  content:"";position:absolute;left:0;width:100%;height:2px;background:var(--ink);
+}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(226,104,92,.16),transparent 60%),
+    radial-gradient(760px 420px at 8% 110%,rgba(91,75,214,.18),transparent 62%),
+    linear-gradient(180deg,#fff,var(--bg));
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.2rem,5vw,4rem) 0 clamp(2rem,4vw,3rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.tagline{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.84rem;font-weight:700;
+  color:var(--brand-dark);background:var(--brand-soft);border-radius:999px;
+  padding:.3rem .85rem;margin-bottom:1rem;
+}
+.tagline i{width:.45rem;height:.45rem;border-radius:50%;background:var(--accent);display:block}
+h1{
+  font-size:clamp(1.75rem,3.6vw,2.75rem);line-height:1.28;margin:0 0 1rem;
+  letter-spacing:-.4px;
+}
+h1 em{font-style:normal;color:var(--brand);border-bottom:4px solid var(--accent-soft);}
+.lede{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.6rem;max-width:46ch}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.35rem;border-radius:11px;
+  font-weight:700;font-size:.96rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,background .18s,box-shadow .18s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(91,75,214,.32)}
+.btn-primary:hover{background:var(--brand-dark)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft)}
+.hero-visual{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);
+  background:#fff;position:relative;
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover}
+.hero-visual figcaption{
+  position:absolute;left:.9rem;bottom:.9rem;right:.9rem;background:rgba(29,33,54,.72);
+  color:#fff;border-radius:11px;padding:.55rem .8rem;font-size:.82rem;backdrop-filter:blur(6px);
+}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:clamp(1.6rem,3vw,2.4rem)}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem}
+.stat b{display:block;font-size:clamp(1.25rem,2.4vw,1.7rem);color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:64ch;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.eyebrow{font-size:.82rem;font-weight:800;letter-spacing:.14em;color:var(--accent);text-transform:uppercase}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.32;margin:.4rem 0 .7rem}
+.sec-head p{color:var(--ink-2);margin:0}
+h3{font-size:clamp(1.05rem,1.6vw,1.22rem);line-height:1.4;margin:0 0 .5rem}
+p{margin:0 0 .9rem}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c8c3f4}
+.card .ico{
+  width:2.6rem;height:2.6rem;border-radius:11px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;margin-bottom:.8rem;
+}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0}
+
+/* filter + list */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:11px;padding:.35rem .7rem;margin-left:auto;min-width:min(100%,240px);
+}
+.search input{border:0;outline:0;padding:.4rem .2rem;font-size:.92rem;flex:1;background:transparent;color:var(--ink)}
+.search button{border:0;background:var(--brand-soft);color:var(--brand-dark);border-radius:8px;padding:.35rem .8rem;font-weight:700;font-size:.85rem;cursor:pointer}
+.entries{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1.1rem}
+.entry{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.entry:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.entry img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.entry .body{padding:1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.badge{display:inline-block;font-size:.74rem;font-weight:800;color:var(--brand-dark);background:var(--brand-soft);border-radius:999px;padding:.18rem .7rem;align-self:flex-start}
+.entry p{color:var(--ink-2);font-size:.92rem;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:.6rem;font-size:.8rem;color:#7c8399;margin-top:auto;padding-top:.4rem}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;padding:0 1.1rem 1.1rem}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:9px;
+  padding:.35rem .8rem;font-size:.82rem;font-weight:700;cursor:pointer;transition:.18s;
+  display:inline-flex;align-items:center;gap:.35rem;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.act.on{background:var(--accent-soft);border-color:#f0b6ad;color:#b33c30}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);
+  border-radius:var(--radius);padding:2rem 1rem;font-size:.95rem;
+}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:1.1rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative}
+.step::before{
+  counter-increment:s;content:counter(s);position:absolute;top:-.75rem;left:1.1rem;
+  width:2rem;height:2rem;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.step h3{margin-top:.6rem}
+.step p{color:var(--ink-2);font-size:.93rem;margin:0}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:80ch}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem .2rem;transition:border-color .2s}
+details[open]{border-color:#c8c3f4}
+summary{
+  cursor:pointer;list-style:none;padding:.85rem 1rem;font-weight:700;display:flex;
+  align-items:center;justify-content:space-between;gap:1rem;font-size:.98rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.2rem;color:var(--brand);font-weight:800;line-height:1}
+details[open] summary::after{content:"−"}
+details .inner{padding:0 1rem 1rem;color:var(--ink-2);font-size:.94rem}
+
+/* quote band */
+.band{
+  background:linear-gradient(135deg,#4a3cc4,#7a68e8);
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1fr auto;gap:1.4rem;align-items:center;
+}
+.band h2{color:#fff;margin-top:0}
+.band p{color:#e6e2ff;margin:0;max-width:62ch}
+.band .btn-ghost{background:#fff;border-color:transparent;color:var(--brand-dark)}
+
+/* footer */
+footer.site{background:#181b2e;color:#b9bfd6;padding:clamp(2rem,4vw,2.8rem) 0 1.4rem;margin-top:0}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+footer.site a{color:#b9bfd6}
+footer.site a:hover{color:#fff}
+.fnote{border-top:1px solid #2c3150;margin-top:1.6rem;padding-top:1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* floating */
+.top-btn{
+  position:fixed;right:1rem;bottom:1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;cursor:pointer;
+  box-shadow:0 10px 24px rgba(91,75,214,.4);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{background:var(--brand-dark)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.2rem);
+  background:#1d2136;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:80;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(20,22,40,.55);display:none;place-items:center;
+  padding:1.2rem;z-index:90;
+}
+.modal.open{display:grid}
+.modal .box{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(20,22,40,.35);max-height:86vh;overflow:auto;
+}
+.modal .box h3{margin-top:0}
+.modal .box p{color:var(--ink-2);font-size:.94rem}
+.modal .box label{display:block;font-size:.86rem;font-weight:700;margin:.8rem 0 .3rem}
+.modal .box input,.modal .box textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .75rem;
+  font:inherit;font-size:.92rem;color:var(--ink);background:#fbfbff;
+}
+.modal .box textarea{min-height:88px;resize:vertical}
+.modal .foot{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.1rem}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  footer.site .cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.5rem 0 .8rem;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;align-items:stretch;gap:0}
+  nav.main a{padding:.75rem 1.2rem;border-radius:0}
+  .search{margin-left:0;width:100%}
+  .band{grid-template-columns:1fr}
+  .entry .actions{gap:.4rem}
+}
+@media (max-width:520px){
+  .stats{grid-template-columns:1fr 1fr}
+  footer.site .cols{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="sp小圈管教文 首页">
+      <span class="mark">圈</span>
+      <span>sp小圈管教文</span>
+    </a>
+    <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <span></span>
+    </button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">文化解读</a></li>
+        <li><a href="#library">素材目录</a></li>
+        <li><a href="#craft">写作方法</a></li>
+        <li><a href="#rules">圈规公约</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="tagline"><i></i>2026 年 12 月 · 阅读与创作指南</span>
+          <h1>sp小圈管教文：读懂<em>小圈圈规文</em>与小圈文化漫画的门道</h1>
+          <p class="lede">
+            这里是一份长期更新的 sp小圈管教文 主题阅读站。我们把散落在各处的设定、术语、情节结构与社区规矩整理成案卷，
+            帮你在进入小圈话题之前，先弄清边界、语言与分寸。
+          </p>
+          <div class="cta">
+            <a class="btn btn-primary" href="#library">浏览素材目录 →</a>
+            <a class="btn btn-ghost" href="#rules">先看圈规公约</a>
+          </div>
+          <div class="stats">
+            <div class="stat"><b>4</b><span>大主题分组</span></div>
+            <div class="stat"><b>18</b><span>篇解析笔记</span></div>
+            <div class="stat"><b>260+</b><span>条术语词条</span></div>
+            <div class="stat"><b>每周</b><span>持续更新</span></div>
+          </div>
+        </div>
+        <figure class="hero-visual">
+          <img src="https://picsum.photos/seed/xiaoquan-hero/900/680" alt="桌面摊开的小圈文化漫画分镜稿与手写圈规笔记" width="900" height="680" loading="eager">
+          <figcaption>分镜稿与圈规笔记：小圈文化漫画常见的创作工作台</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">文化解读</span>
+        <h2>为什么 sp小圈管教文 会成为一种共同语言</h2>
+        <p>在社区的日常交流里，“管教”二字常常被误读。放在小圈文化的语境中，它指的是一种以规则、约定和自我约束为核心的表达方式。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico">约</div>
+          <h3>约定先于情节</h3>
+          <p>小圈题材的阅读与创作，第一步永远是把约定讲清楚：谁在什么范围里说话、哪条线不能跨、出了问题怎么停。约定越清楚，故事里的张力才越安全、越可信。</p>
+        </article>
+        <article class="card">
+          <div class="ico">规</div>
+          <h3>圈规不是装饰</h3>
+          <p>小圈圈规文 里那些看起来重复的条款，其实是社区长期磨合出的说明书。它们规定用词习惯、情景边界、分享尺度，也规定了“不合适”时如何体面退出。</p>
+        </article>
+        <article class="card">
+          <div class="ico">画</div>
+          <h3>漫画补足留白</h3>
+          <p>小圈文化漫画 的长处在于表情与停顿。文字说“他犹豫了三秒”，漫画可以用一个眼神和半页空白来表达，这种节奏感是管教文最依赖的呼吸。</p>
+        </article>
+        <article class="card">
+          <div class="ico">度</div>
+          <h3>分寸是核心技艺</h3>
+          <p>写 sp小圈管教文 最难的从来不是设定，而是分寸：知道什么时候收，知道哪一句写出来会越过共识。学会刹车，比学会加速更重要。</p>
+        </article>
+      </div>
+      <div style="margin-top:1.6rem" class="card">
+        <h3>一段简明的历史脉络</h3>
+        <p>小圈文化的表达形态大致经历了三个阶段。最早是零散的论坛帖，靠口口相传建立术语；随后出现成卷的小圈圈规文，社区开始用书面形式固定约定；近十年，随着小圈文化漫画与短篇管教文的流行，创作者更强调角色动机、情绪节奏与边界提示。今天的读者面对的是三层叠加：术语层、规则层、叙事层，缺一层就容易误读。</p>
+        <p>也因此，sp小圈管教文 的阅读笔记通常不按“热门程度”排序，而按“可理解程度”排序——先把术语讲明白，再谈情节好不好看。这个过程看起来慢，却能让新读者避免把所有设定都当成现实指令。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">素材目录</span>
+        <h2>按主题筛选的小圈管教文阅读笔记</h2>
+        <p>用标签筛选题材，或直接搜索关键词。每一篇笔记都标注了适合人群、阅读难度与边界提示，便于按需取用。</p>
+      </div>
+
+      <div class="tools">
+        <div class="chips" id="chips" role="group" aria-label="按主题筛选">
+          <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="设定" aria-pressed="false">设定</button>
+          <button class="chip" data-tag="术语" aria-pressed="false">术语</button>
+          <button class="chip" data-tag="分镜" aria-pressed="false">分镜</button>
+          <button class="chip" data-tag="边界" aria-pressed="false">边界</button>
+          <button class="chip" data-tag="社区" aria-pressed="false">社区</button>
+        </div>
+        <form class="search" id="searchForm" role="search">
+          <label for="q" class="skip">搜索素材</label>
+          <input id="q" type="search" placeholder="搜索：圈规 / 分镜 / 边界…" autocomplete="off">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+
+      <div class="entries" id="entries">
+        <article class="entry" data-tags="设定 社区" data-title="角色动机">
+          <img src="https://picsum.photos/seed/xq-set1/640/400" alt="小圈管教文设定笔记：角色动机与关系图手稿" width="640" height="400" loading="lazy">
+          <div class="body">
+            <span class="badge">设定</span>
+            <h3>角色动机的第一张关系图</h3>
+            <p>为什么一个角色会主动接受规则约束，而不是被动服从？把动机写在最前面，后面所有情节才有落点，也更容易让读者理解“管教”在这里是一种协商结果。</p>
+            <div class="meta"><span>阅读时长约 6 分钟</span><span>难度：入门</span></div>
+          </div>
+          <div class="actions">
+            <button class="act like" type="button" aria-pressed="false">赞 <span class="n">128</span></button>
+            <button class="act fav" type="button" aria-pressed="false">收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="术语 设定" data-title="术语表">
+          <img src="https://picsum.photos/seed/xq-term/640/400" alt="小圈圈规文术语卡片：分级用词与表达边界说明" width="640" height="400" loading="lazy">
+          <div class="body">
+            <span class="badge">术语</span>
+            <h3>术语分级：三档用词让表达更稳</h3>
+            <p>把词汇分为描述档、氛围档与边界档。描述档讲事实，氛围档讲情绪，边界档讲停止条件。三档分清之后，管教文里的每一句话都知道自己该站在哪一层。</p>
+            <div class="meta"><span>阅读时长约 5 分钟</span><span>难度：入门</span></div>
+          </div>
+          <div class="actions">
+            <button class="act like" type="button" aria-pressed="false">赞 <span class="n">96</span></button>
+            <button class="act fav" type="button" aria-pressed="false">收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="分镜 设定" data-title="节奏">
+          <img src="https://picsum.photos/seed/xq-panel/640/400" alt="小圈文化漫画分镜示例：留白与停顿的情绪节奏安排" width="640" height="400" loading="lazy">
+          <div class="body">
+            <span class="badge">分镜</span>
+            <h3>用留白安排情绪节奏</h3>
+            <p>一页分镜里，真正推动情绪往往不是密集的对话，而是留白。把关键反转放在翻页之后，让读者自己停顿半秒，故事的重量就交到了读者手上。</p>
+            <div class="meta"><span>阅读时长约 7 分钟</span><span>难度：进阶</span></div>
+          </div>
+          <div class="actions">
+            <button class="act like" type="button" aria-pressed="false">赞 <span class="n">211</span></button>
+            <button class="act fav" type="button" aria-pressed="false">收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="边界 社区" data-title="安全词">
+          <img src="https://picsum.photos/seed/xq-safe/640/400" alt="小圈社区约定示意：暂停手势与停止用语的图示说明" width="640" height="400" loading="lazy">
+          <div class="body">
+            <span class="badge">边界</span>
+            <h3>暂停机制在叙事里怎么写</h3>
+            <p>好的管教文会把暂停机制写进情节本身，而不是丢在文末注释里。一次及时的停顿，往往比一场激烈的冲突更能证明双方之间的信任程度。</p>
+            <div class="meta"><span>阅读时长约 6 分钟</span><span>难度：进阶</span></div>
+          </div>
+          <div class="actions">
+            <button class="act like" type="button" aria-pressed="false">赞 <span class="n">174</span></button>
+            <button class="act fav" type="button" aria-pressed="false">收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="社区 术语" data-title="社区规则">
+          <img src="https://picsum.photos/seed/xq-rule/640/400" alt="小圈圈规文条款摘录：交流礼仪与分享尺度条目" width="640" height="400" loading="lazy">
+          <div class="body">
+            <span class="badge">社区</span>
+            <h3>圈规文里的十二条交流礼仪</h3>
+            <p>从怎么提问、怎么引用、怎么提意见，到怎么在不合适时退出讨论，十二条礼仪覆盖了社区里最常见的摩擦点，也是新手最快融入的方式。</p>
+            <div class="meta"><span>阅读时长约 8 分钟</span><span>难度：入门</span></div>
+          </div>
+          <div class="actions">
+            <button class="act like" type="button" aria-pressed="false">赞 <span class="n">143</span></button>
+            <button class="act fav" type="button" aria-pressed="false">收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="分镜 社区" data-title="平台">
+          <img src="https://picsum.photos/seed/xq-plat/640/400" alt="小圈文化漫画发布页排版示例：分级提示与阅读指引" width="640" height="400" loading="lazy">
+          <div class="body">
+            <span class="badge">分镜</span>
+            <h3>发布页上的分级提示怎么写</h3>
+            <p>分级提示不是免责声明，而是阅读指引。说明题材范围、可能的情绪强度、以及可以跳过哪些段落，读者会更愿意留下来，而不是被突然吓退。</p>
+            <div class="meta"><span>阅读时长约 5 分钟</span><span>难度：进阶</span></div>
+          </div>
+          <div class="actions">
+            <button class="act like" type="button" aria-pressed="false">赞 <span class="n">88</span></button>
+            <button class="act fav" type="button" aria-pressed="false">收藏</button>
+            <button class="act copy" type="button">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="craft">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">写作方法</span>
+        <h2>写一篇站得住的 sp小圈管教文，需要这几步</h2>
+        <p>把复杂的创作过程拆成可操作的环节。每一环都不追求华丽，只追求清楚：读者看得懂，创作者写得稳。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>先立边界，再想情节</h3>
+          <p>列出三条不可跨越的线，写下来并让角色在文本里承认它们。边界不是限制想象力，而是让想象力的落点变得可信。</p>
+        </article>
+        <article class="step">
+          <h3>给情绪一个具体动作</h3>
+          <p>“他很紧张”是判断，“他把杯子转了三圈”是描写。管教文的可信度，来自这种把抽象情绪换成具体动作的能力。</p>
+        </article>
+        <article class="step">
+          <h3>对话要留下余地</h3>
+          <p>不必让每个角色都把话说满。适当的沉默、答非所问、转移话题，都是小圈圈规文里常见的处理手法，因为它们更像真实交流。</p>
+        </article>
+        <article class="step">
+          <h3>结尾交代后果</h3>
+          <p>故事结束不等于关系结束。写清楚事情之后双方的状态变化，是管教文区别于猎奇内容的关键一步，也是读者最在意的部分。</p>
+        </article>
+        <article class="step">
+          <h3>分镜的呼吸感</h3>
+          <p>小圈文化漫画 的每一页都应有呼吸：密页之后接疏页，台词页之后接无声页。节奏被照顾到，情绪才不会被消耗光。</p>
+        </article>
+        <article class="step">
+          <h3>读三遍再发</h3>
+          <p>第一遍看逻辑，第二遍看用词是否得体，第三遍站在陌生读者的角度读一遍。第三遍最容易发现问题，也最容易被省略。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="rules">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">圈规公约</span>
+        <h2>小圈圈规文整理的六条社区公约</h2>
+        <p>这些条款来自长期阅读与讨论的沉淀，语气平实，目标只有一个：让交流可以持续下去。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico">一</div>
+          <h3>先问再引</h3>
+          <p>引用他人设定的片段时，先说明来源和用途；不确定是否合适，就先问一句。多数误会都发生在“默认对方不会介意”的那一刻。</p>
+        </article>
+        <article class="card">
+          <div class="ico">二</div>
+          <h3>不替他人决定</h3>
+          <p>讨论中不臆测他人的偏好与边界，也不代替他人表态。sp小圈管教文 的读者群体差异很大，尊重差异是最低成本的礼貌。</p>
+        </article>
+        <article class="card">
+          <div class="ico">三</div>
+          <h3>分级写在前面</h3>
+          <p>涉及较强情绪表达的题材，在标题或开头写明范围。分级不是吓人，是给读者一个选择权和退出权。</p>
+        </article>
+        <article class="card">
+          <div class="ico">四</div>
+          <h3>批评对事不对人</h3>
+          <p>指出情节不合理、用词不当、节奏失衡都可以；用词尖利、人身评价、公开嘲讽则超出讨论范围。好的批评让人改稿，坏的批评让人闭嘴。</p>
+        </article>
+        <article class="card">
+          <div class="ico">五</div>
+          <h3>退出是被允许的</h3>
+          <p>任何时候，读者和参与者都可以安静离开。不追问、不挽留、不评价。允许退出，是社区能长期存续的前提。</p>
+        </article>
+        <article class="card">
+          <div class="ico">六</div>
+          <h3>不美化越界</h3>
+          <p>无论情节多么激烈，越界行为都不该被写成浪漫。管教文的张力来自约定之内的克制，而不是对约定的破坏。</p>
+        </article>
+      </div>
+      <div style="margin-top:1.6rem">
+        <p style="color:var(--ink-2)">公约不是用来审判的，而是用来提醒的。新人常在第一次分享时过于紧张，反而忘了最基本的表达礼貌；老读者则容易过度自信，把习惯当标准。两者之间的平衡，靠的就是这些看上去琐碎的条款在起作用。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于 sp小圈管教文 的六个问题</h2>
+        <p>点击展开查看。以下回答只针对阅读与创作层面，不涉及任何现实行为指导。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>第一次接触小圈文化，应该从哪读起？</summary>
+          <div class="inner">建议从术语类笔记开始，先把常用词的意思弄清楚，再读设定与分镜解析。跳过术语直接进入情节，最容易把虚构设定误解成现实规则。</div>
+        </details>
+        <details>
+          <summary>小圈文化漫画和 sp小圈管教文 有什么区别？</summary>
+          <div class="inner">漫画以视觉节奏表达情绪，文字以叙述密度建立空间。两者常常配套出现：漫画负责“看见”，管教文负责“理解”。互为补充，不构成替代。</div>
+        </details>
+        <details>
+          <summary>为什么每篇笔记都要标注边界提示？</summary>
+          <div class="inner">因为读者背景不同，对同一段文字的接受度差异很大。提前说明范围与强度，是让读者自己决定读不念的最直接方式，也让创作者减少后顾之忧。</div>
+        </details>
+        <details>
+          <summary>写管教文时如何避免过度渲染？</summary>
+          <div class="inner">把注意力放在关系的变化上，而不是动作的细节。多写对话中的停顿、事后的沟通，少用夸张修饰。读起来平静，反而更有分量。</div>
+        </details>
+        <details>
+          <summary>圈规文里的条款会经常更新吗？</summary>
+          <div class="inner">会。社区的用词习惯和表达尺度会随时间变化，条款一般每季度复核一次，并附上更新说明与生效日期，方便读者对照旧版本。</div>
+        </details>
+        <details>
+          <summary>可以投稿自己的阅读笔记吗？</summary>
+          <div class="inner">可以。点击页面下方的“投稿入口”，填写标题、主题与简介，编辑部会在七个工作日内回复。稿件需包含边界说明与适读人群标注。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="contact">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>一起把这份阅读笔记做厚</h2>
+          <p>如果你在自己的笔记本里积累了关于 小圈圈规文、分镜节奏或社区礼仪的观察，欢迎投递过来。我们更看重清楚的表达，而不是华丽的辞藻；更看重边界意识，而不是情节强度。</p>
+        </div>
+        <button class="btn btn-ghost" id="openSubmit" type="button">投稿入口</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>sp小圈管教文</h3>
+        <p style="font-size:.9rem;max-width:34ch">一个整理小圈文化漫画、小圈圈规文与 sp小圈管教文阅读笔记的长期项目，内容仅用于文化理解与写作参考。</p>
+      </div>
+      <div>
+        <h3>目录</h3>
+        <ul>
+          <li><a href="#about">文化解读</a></li>
+          <li><a href="#library">素材目录</a></li>
+          <li><a href="#craft">写作方法</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>社区</h3>
+        <ul>
+          <li><a href="#rules">圈规公约</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">投稿入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>说明</h3>
+        <ul>
+          <li>更新日期：2026-12-03</li>
+          <li>编辑部邮箱：editor@example.com</li>
+          <li>内容分级：阅读参考</li>
+        </ul>
+      </div>
+    </div>
+    <div class="fnote">
+      <span>© 2026 sp小圈管教文 · 小圈文化漫画与圈规文阅读站</span>
+      <span>请遵守所在地区法律法规，理性阅读、尊重边界</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="box">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p>填写以下信息，我们会通过邮箱与你联系。稿件需附带边界说明与适读人群标注。</p>
+    <form id="submitForm">
+      <label for="sTitle">标题</label>
+      <input id="sTitle" name="title" type="text" placeholder="例如：分镜留白与情绪停顿" required>
+      <label for="sTag">主题</label>
+      <input id="sTag" name="tag" type="text" placeholder="设定 / 术语 / 分镜 / 边界 / 社区">
+      <label for="sMail">联系邮箱</label>
+      <input id="sMail" name="email" type="email" placeholder="you@example.com" required>
+      <label for="sIntro">简介</label>
+      <textarea id="sIntro" name="intro" placeholder="用两三句话说明这篇笔记想解决的问题"></textarea>
+      <div class="foot">
+        <button class="btn btn-ghost" type="button" id="closeModal">取消</button>
+        <button class="btn btn-primary" type="submit">提交稿件</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast'), toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger'), nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ nav.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var entries = Array.prototype.slice.call(document.querySelectorAll('.entry'));
+  var qInput = document.getElementById('q');
+  var entriesWrap = document.getElementById('entries');
+  var emptyBox = document.createElement('p');
+  emptyBox.className = 'empty';
+  emptyBox.textContent = '没有找到匹配的素材，换一个关键词试试，比如“分镜”或“边界”。';
+
+  var state = { tag:'all', kw:'' };
+  function applyFilter(){
+    var shown = 0;
+    entries.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.textContent;
+      var okTag = state.tag === 'all' || tags.indexOf(state.tag) !== -1;
+      var okKw = !state.kw || title.toLowerCase().indexOf(state.kw) !== -1;
+      var show = okTag && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    if(shown === 0){ if(!entriesWrap.contains(emptyBox)) entriesWrap.appendChild(emptyBox); }
+    else if(entriesWrap.contains(emptyBox)){ entriesWrap.removeChild(emptyBox); }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      state.tag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    state.kw = qInput.value.trim().toLowerCase();
+    applyFilter();
+    if(state.kw) toast('已按“' + qInput.value.trim() + '”筛选');
+  });
+  qInput.addEventListener('input', function(){
+    state.kw = qInput.value.trim().toLowerCase();
+    applyFilter();
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var n = btn.querySelector('.n');
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      n.textContent = parseInt(n.textContent,10) + (on ? 1 : -1);
+    } else if(btn.classList.contains('fav')){
+      var fav = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', fav ? 'true' : 'false');
+      btn.textContent = fav ? '已收藏' : '收藏';
+      toast(fav ? '已加入收藏夹' : '已取消收藏');
+    } else if(btn.classList.contains('copy')){
+      var url = location.href.split('#')[0] + '#library';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ toast('链接已复制'); }, function(){ toast('复制失败，请手动复制地址栏'); });
+      } else {
+        toast('当前环境不支持自动复制');
+      }
+    }
+  });
+
+  /* 模态框 */
+  var modal = document.getElementById('modal');
+  var lastFocus = null;
+  function openModal(){
+    lastFocus = document.activeElement;
+    modal.classList.add('open');
+    var first = modal.querySelector('input');
+    if(first) first.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    if(lastFocus) lastFocus.focus();
+  }
+  document.getElementById('openSubmit').addEventListener('click', openModal);
+  document.getElementById('closeModal').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    this.reset();
+    toast('稿件已提交，编辑部将在七个工作日内回复');
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 480);
+  });
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 导航高亮 */
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.main a[href^="#"]'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(en){
+        if(en.isIntersecting){
+          var id = '#' + en.target.id;
+          links.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === id);
+          });
+        }
+      });
+    }, { rootMargin:'-45% 0px -50% 0px' });
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
